@@ -1,6 +1,6 @@
 # CarbonTerminal
 
-CarbonTerminal connects to the `zsh` already installed on the machine. It is a sister project to [CarbonUI](../carbonui), which is a sister project to [Carbonide](../carbonide). It does not depend on either of them.
+CarbonTerminal connects to the `zsh` already installed on the machine. It is a sister project to [CarbonUI](https://github.com/lejio/carbon-ui), which is a sister project to [Carbonide](https://github.com/lejio/carbonide). It does not depend on either of them.
 
 The library opens a PTY, starts `zsh -i` in a directory you choose, and gives you the duplex connection: write bytes, resize, and read the screen. It does not draw a terminal, list other sessions, or spawn any other program.
 
@@ -21,4 +21,3 @@ let screen = terminal.contents();
 ## Layout
 
 - `crates/carbonterminal` — the library. Depends on `portable-pty` and `vt100`.
-# carbonterminal
